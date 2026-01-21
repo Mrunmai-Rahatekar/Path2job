@@ -1,0 +1,48 @@
+# ================================
+# Core Python & Web Framework
+# ================================
+Django
+django-crispy-forms
+crispy-bootstrap5
+asgiref
+sqlparse
+tzdata
+
+# ================================
+# Machine Learning & Data Science
+# ================================
+numpy
+pandas
+scikit-learn
+scipy
+joblib
+
+# ================================
+# Data Visualization
+# ================================
+matplotlib
+seaborn
+
+# ================================
+# Computer Vision & Media Processing
+# ================================
+opencv-python
+pillow
+moviepy
+imageio
+imageio-ffmpeg
+
+# ================================
+# Audio & Video Utilities (used by moviepy)
+# ================================
+decorator
+tqdm
+proglog
+
+# ================================
+# Django Media & File Handling
+# ================================
+python-dateutil
+six
+
+
